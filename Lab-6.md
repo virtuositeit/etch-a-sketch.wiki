@@ -26,7 +26,7 @@ A string with X, Y values separated by a ','.
 Arduino continues to read analog data from the sensors, and sends new data to a pre-defined port on the server when certain conditions are met.  
 
 ### What range of output X & Y values do you need? Is it better to map the values from the inputs to the outputs in the Arduino code, the Node code or Client code? Why?  
-
+The effective output range of X and Y should correspond to the screen or window size of the client. The input range from the potentiometers are fixed, so it'd be a good idea to do the mapping and conversion in the client-side JavaScript code, as client-side code can get the height and width of the client's screen and window.  
 
 ### How often do you need to be sending data from the Arduino? 
 Only when new x value or y value is detected from the sensors.  
