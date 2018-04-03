@@ -20,7 +20,7 @@ When the server code receives a string 'rst' from Arduino, it will send 'reset' 
 We are using two potentiometers and a force sensitive receiver. Potentiometers can generate a range of values, and the force sensitive receiver will only trigger reset message when a certain level of pressure is reached.  
 
 ### In what format does the server expect the X & Y values from the Arduino?  
-A string with X, Y values separated by a ','.
+A string with X, Y values separated by a comma ','.
 
 ### What else does the Arduino need to do? The sensorCode folder has an almost working example. 
 Arduino continues to read analog data from the sensors, and sends new data to a pre-defined port on the server when certain conditions are met.  
